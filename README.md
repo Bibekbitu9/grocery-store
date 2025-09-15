@@ -60,3 +60,4 @@ To run the application with Docker, make sure you have Docker and Docker Compose
     *   **Frontend:** `http://localhost:5173`
     *   **Backend API:** `http://localhost:8080/api`
     *   **Database:** `localhost:5432`
+# grocery-store
